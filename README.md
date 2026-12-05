@@ -6,7 +6,7 @@
 
 BTC Ledger bot: a trend-following EMA bot that trades ETH, SOL and RAY against BTC on 15-minute candles, starting from 1 BTC. It stays in BTC through sideways chop and only buys a confirmed trend (EMA(8) above EMA(48) with the close above EMA(48)), exits on trend reversal or a 3% stop-loss, and a 5% drawdown guard sells everything and pauses entries. See STRATEGY.md for the full rules.
 
-Backtest on the kit practice window (1–4 Dec 2026, exact engine replica): score ~973,000,000,000 pBTC, final ~1.019 BTC, worst drawdown ~4.3%, 26 trades — vs the kit momentum baseline's 620,892,344,722 pBTC, 0.788 BTC final, 21.2% drawdown, 440 trades.
+Backtest on the kit practice window (1–4 Dec 2026, `grade-local` with the kit's own engine): score 965,255,360,596 pBTC, final 1.0129 BTC, worst drawdown 4.7%, 28 trades, 0 rejected decisions — vs the kit momentum baseline's 620,892,344,722 pBTC, 0.788 BTC final, 21.2% drawdown, 440 trades.
 
 ## Run it
 
